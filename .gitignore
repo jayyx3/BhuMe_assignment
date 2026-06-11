@@ -16,3 +16,12 @@ Thumbs.db
 
 # IDE
 .antigravity/
+
+# Screenshot files
+*.png
+*.jpg
+*.jpeg
+
+# Raw village data (large files)
+Vadnerbhairav/*.tif
+Malatavadi/*.tif
